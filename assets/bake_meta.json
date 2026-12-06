@@ -1,0 +1,27 @@
+{
+ "pano": {
+  "file": "horizon_pano.jpg",
+  "origin": [
+   0.0,
+   10.0,
+   1.600000023841858
+  ],
+  "camRotEulerDeg": [
+   90,
+   0,
+   -90
+  ],
+  "nearHiddenWithin_m": 150.0
+ },
+ "env": {
+  "file": "env_1k.hdr",
+  "hdriRotZdeg": -194.0
+ },
+ "ground": {
+  "file": "ground_bake.jpg",
+  "xMin": -40.0,
+  "xMax": 40.0,
+  "yMin": -56.0,
+  "yMax": 56.0
+ }
+}

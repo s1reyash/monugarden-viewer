@@ -1,0 +1,724 @@
+{
+ "types": {
+  "LIB_jacaranda_LOD1": {
+   "file": "trees/LIB_jacaranda_LOD1.png",
+   "size": 25.394,
+   "centerX": -0.712,
+   "baseZ": 0.0,
+   "bottomOffset": -0.657,
+   "width": 24.417,
+   "height": 19.473
+  },
+  "LIB_tree_small_02": {
+   "file": "trees/LIB_tree_small_02.png",
+   "size": 4.747,
+   "centerX": 0.15,
+   "baseZ": 0.0,
+   "bottomOffset": -0.119,
+   "width": 4.293,
+   "height": 4.564
+  }
+ },
+ "instances": [
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -31.42,
+    -22.87,
+    0.0
+   ],
+   "scale": 0.299,
+   "rotZdeg": 116.6
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -36.61,
+    -19.4,
+    0.0
+   ],
+   "scale": 1.963,
+   "rotZdeg": 327.5
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -30.56,
+    15.77,
+    0.0
+   ],
+   "scale": 0.279,
+   "rotZdeg": 227.0
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    6.38,
+    -23.24,
+    0.0
+   ],
+   "scale": 1.561,
+   "rotZdeg": 194.6
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -39.35,
+    -29.43,
+    0.0
+   ],
+   "scale": 0.323,
+   "rotZdeg": 197.2
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    38.11,
+    25.6,
+    0.0
+   ],
+   "scale": 1.357,
+   "rotZdeg": 167.6
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -31.42,
+    -3.6,
+    0.0
+   ],
+   "scale": 0.246,
+   "rotZdeg": 108.1
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -41.47,
+    -31.17,
+    0.0
+   ],
+   "scale": 0.269,
+   "rotZdeg": 176.0
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    35.69,
+    7.22,
+    0.0
+   ],
+   "scale": 1.812,
+   "rotZdeg": 126.1
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    30.27,
+    -1.69,
+    0.0
+   ],
+   "scale": 1.728,
+   "rotZdeg": 111.5
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    41.0,
+    -0.15,
+    0.0
+   ],
+   "scale": 1.614,
+   "rotZdeg": 177.7
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    41.84,
+    8.04,
+    0.0
+   ],
+   "scale": 0.345,
+   "rotZdeg": 197.8
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -33.15,
+    -21.82,
+    0.0
+   ],
+   "scale": 0.293,
+   "rotZdeg": 54.3
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -16.32,
+    -30.29,
+    0.0
+   ],
+   "scale": 1.62,
+   "rotZdeg": 219.5
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    37.61,
+    -19.26,
+    0.0
+   ],
+   "scale": 1.989,
+   "rotZdeg": 313.6
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -35.11,
+    -23.23,
+    0.0
+   ],
+   "scale": 1.964,
+   "rotZdeg": 158.6
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    41.47,
+    4.5,
+    0.0
+   ],
+   "scale": 0.243,
+   "rotZdeg": 220.9
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -31.23,
+    -6.92,
+    0.0
+   ],
+   "scale": 0.286,
+   "rotZdeg": 305.6
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    1.47,
+    -33.41,
+    0.0
+   ],
+   "scale": 1.783,
+   "rotZdeg": 249.1
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    23.23,
+    33.74,
+    0.0
+   ],
+   "scale": 0.291,
+   "rotZdeg": 329.1
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -12.99,
+    -28.39,
+    0.0
+   ],
+   "scale": 0.306,
+   "rotZdeg": 327.0
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    25.96,
+    -31.67,
+    0.0
+   ],
+   "scale": 1.44,
+   "rotZdeg": 220.8
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    20.79,
+    -31.48,
+    0.0
+   ],
+   "scale": 1.785,
+   "rotZdeg": 177.4
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -31.23,
+    -1.32,
+    0.0
+   ],
+   "scale": 0.253,
+   "rotZdeg": 344.3
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    36.03,
+    -27.75,
+    0.0
+   ],
+   "scale": 1.884,
+   "rotZdeg": 224.7
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    31.04,
+    19.63,
+    0.0
+   ],
+   "scale": 0.284,
+   "rotZdeg": 43.2
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -37.09,
+    -1.52,
+    0.0
+   ],
+   "scale": 1.728,
+   "rotZdeg": 267.6
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -2.31,
+    23.87,
+    0.0
+   ],
+   "scale": 1.31,
+   "rotZdeg": 214.5
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    13.47,
+    -27.21,
+    0.0
+   ],
+   "scale": 1.32,
+   "rotZdeg": 349.5
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    0.1,
+    25.11,
+    0.0
+   ],
+   "scale": 1.343,
+   "rotZdeg": 76.6
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    35.79,
+    31.93,
+    0.0
+   ],
+   "scale": 1.672,
+   "rotZdeg": 266.4
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -43.32,
+    31.32,
+    0.0
+   ],
+   "scale": 1.421,
+   "rotZdeg": 188.5
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    20.27,
+    -25.91,
+    0.0
+   ],
+   "scale": 0.324,
+   "rotZdeg": 170.5
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -36.09,
+    2.72,
+    0.0
+   ],
+   "scale": 1.61,
+   "rotZdeg": 38.2
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    0.5,
+    -30.31,
+    0.0
+   ],
+   "scale": 0.29,
+   "rotZdeg": 220.5
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    2.09,
+    33.07,
+    0.0
+   ],
+   "scale": 1.888,
+   "rotZdeg": 89.2
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -34.05,
+    25.79,
+    0.0
+   ],
+   "scale": 0.237,
+   "rotZdeg": 49.4
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    25.55,
+    -33.27,
+    0.0
+   ],
+   "scale": 0.245,
+   "rotZdeg": 241.0
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    31.95,
+    7.38,
+    0.0
+   ],
+   "scale": 1.413,
+   "rotZdeg": 317.8
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -38.67,
+    -21.14,
+    0.0
+   ],
+   "scale": 0.282,
+   "rotZdeg": 155.3
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -41.66,
+    -17.39,
+    0.0
+   ],
+   "scale": 0.261,
+   "rotZdeg": 6.5
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -28.66,
+    -31.84,
+    0.0
+   ],
+   "scale": 0.277,
+   "rotZdeg": 326.1
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -39.6,
+    -13.93,
+    0.0
+   ],
+   "scale": 1.488,
+   "rotZdeg": 193.2
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -37.03,
+    23.0,
+    0.0
+   ],
+   "scale": 1.485,
+   "rotZdeg": 6.1
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -30.52,
+    9.22,
+    0.0
+   ],
+   "scale": 1.978,
+   "rotZdeg": 43.8
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -28.7,
+    29.54,
+    0.0
+   ],
+   "scale": 1.503,
+   "rotZdeg": 94.3
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -28.99,
+    31.64,
+    0.0
+   ],
+   "scale": 1.311,
+   "rotZdeg": 180.0
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    31.28,
+    14.03,
+    0.0
+   ],
+   "scale": 0.308,
+   "rotZdeg": 263.9
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    34.99,
+    30.25,
+    0.0
+   ],
+   "scale": 0.252,
+   "rotZdeg": 196.5
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -40.04,
+    -21.37,
+    0.0
+   ],
+   "scale": 0.281,
+   "rotZdeg": 317.5
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    14.87,
+    32.45,
+    0.0
+   ],
+   "scale": 0.301,
+   "rotZdeg": 19.9
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -40.93,
+    -23.89,
+    0.0
+   ],
+   "scale": 0.272,
+   "rotZdeg": 249.4
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    43.64,
+    24.93,
+    0.0
+   ],
+   "scale": 0.254,
+   "rotZdeg": 118.4
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -14.82,
+    -27.7,
+    0.0
+   ],
+   "scale": 1.474,
+   "rotZdeg": 65.9
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -36.82,
+    -23.73,
+    0.0
+   ],
+   "scale": 0.23,
+   "rotZdeg": 279.4
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -24.05,
+    -29.89,
+    0.0
+   ],
+   "scale": 0.321,
+   "rotZdeg": 109.5
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -0.52,
+    30.69,
+    0.0
+   ],
+   "scale": 1.877,
+   "rotZdeg": 259.4
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    1.17,
+    30.81,
+    0.0
+   ],
+   "scale": 1.937,
+   "rotZdeg": 257.4
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    6.16,
+    -31.92,
+    0.0
+   ],
+   "scale": 1.36,
+   "rotZdeg": 271.0
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    12.34,
+    -26.52,
+    0.0
+   ],
+   "scale": 1.739,
+   "rotZdeg": 15.1
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    16.26,
+    25.17,
+    0.0
+   ],
+   "scale": 1.824,
+   "rotZdeg": 225.4
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    3.17,
+    -30.95,
+    0.0
+   ],
+   "scale": 1.892,
+   "rotZdeg": 181.1
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    23.08,
+    -30.88,
+    0.0
+   ],
+   "scale": 0.331,
+   "rotZdeg": 84.5
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    36.94,
+    31.2,
+    0.0
+   ],
+   "scale": 1.354,
+   "rotZdeg": 27.6
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    30.73,
+    -10.17,
+    0.0
+   ],
+   "scale": 1.785,
+   "rotZdeg": 53.1
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    -18.82,
+    27.58,
+    0.0
+   ],
+   "scale": 1.995,
+   "rotZdeg": 243.3
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    30.92,
+    0.29,
+    0.0
+   ],
+   "scale": 0.35,
+   "rotZdeg": 197.7
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    41.43,
+    -16.17,
+    0.0
+   ],
+   "scale": 0.336,
+   "rotZdeg": 139.3
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "pos": [
+    38.18,
+    -4.16,
+    0.0
+   ],
+   "scale": 1.591,
+   "rotZdeg": 253.2
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "pos": [
+    -34.12,
+    22.02,
+    0.0
+   ],
+   "scale": 0.242,
+   "rotZdeg": 135.4
+  }
+ ]
+}

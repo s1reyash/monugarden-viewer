@@ -1,0 +1,192 @@
+{
+ "tiles": [
+  {
+   "name": "E0",
+   "core": [
+    0.0,
+    17.5,
+    -46.0,
+    -30.0
+   ],
+   "bytes": 3146290,
+   "bytes_lo": 1608408
+  },
+  {
+   "name": "E1",
+   "core": [
+    0.0,
+    17.5,
+    -30.0,
+    -14.45
+   ],
+   "bytes": 2247250,
+   "bytes_lo": 630872
+  },
+  {
+   "name": "E2",
+   "core": [
+    0.0,
+    17.5,
+    -14.45,
+    3.0
+   ],
+   "bytes": 5574584,
+   "bytes_lo": 3838782
+  },
+  {
+   "name": "E3",
+   "core": [
+    0.0,
+    17.5,
+    3.0,
+    20.5
+   ],
+   "bytes": 3101618,
+   "bytes_lo": 1027348
+  },
+  {
+   "name": "W0",
+   "core": [
+    -17.5,
+    0.0,
+    -46.0,
+    -30.0
+   ],
+   "bytes": 2187078,
+   "bytes_lo": 997310
+  },
+  {
+   "name": "W1",
+   "core": [
+    -17.5,
+    0.0,
+    -30.0,
+    -14.45
+   ],
+   "bytes": 3651010,
+   "bytes_lo": 2366062
+  },
+  {
+   "name": "W2",
+   "core": [
+    -17.5,
+    0.0,
+    -14.45,
+    3.0
+   ],
+   "bytes": 4027280,
+   "bytes_lo": 2868852
+  },
+  {
+   "name": "W3",
+   "core": [
+    -17.5,
+    0.0,
+    3.0,
+    20.5
+   ],
+   "bytes": 1762126,
+   "bytes_lo": 646582
+  }
+ ],
+ "imposters": [
+  {
+   "type": "LIB_fir_a_LOD1",
+   "file": "assets/tiles/imp_LIB_fir_a_LOD1.webp",
+   "size": 19.4406272315979,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_fir_a_LOD2",
+   "file": "assets/tiles/imp_LIB_fir_a_LOD2.webp",
+   "size": 19.4431418800354,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_fir_b_LOD1",
+   "file": "assets/tiles/imp_LIB_fir_b_LOD1.webp",
+   "size": 14.410484609603882,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_fir_b_LOD2",
+   "file": "assets/tiles/imp_LIB_fir_b_LOD2.webp",
+   "size": 18.851790205560885,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_fir_c_LOD1",
+   "file": "assets/tiles/imp_LIB_fir_c_LOD1.webp",
+   "size": 14.88555277824402,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_fir_c_LOD2",
+   "file": "assets/tiles/imp_LIB_fir_c_LOD2.webp",
+   "size": 14.892240171432496,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_jacaranda_LOD1",
+   "file": "assets/tiles/imp_LIB_jacaranda_LOD1.webp",
+   "size": 33.59829607434486,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_pine_b_LOD2.001",
+   "file": "assets/tiles/imp_LIB_pine_b_LOD2.001.webp",
+   "size": 15.237149744033815,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_pine_b_LOD2",
+   "file": "assets/tiles/imp_LIB_pine_b_LOD2.webp",
+   "size": 15.237149744033815,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_pine_c_LOD2",
+   "file": "assets/tiles/imp_LIB_pine_c_LOD2.webp",
+   "size": 24.728493819634256,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": []
+  },
+  {
+   "type": "LIB_tree_small_02",
+   "file": "assets/tiles/imp_LIB_tree_small_02.webp",
+   "size": 6.850987295439315,
+   "baseScale": 1.0,
+   "rotZ": 0.0,
+   "extra": [
+    {
+     "pos": [
+      4.6,
+      -7.4,
+      0
+     ],
+     "scale": 1.3,
+     "rotZdeg": 0
+    }
+   ]
+  }
+ ]
+}

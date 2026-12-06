@@ -1,0 +1,515 @@
+{
+ "source": "The Monument Store public/images (the photos on themonumentstore.com)",
+ "stores": {
+  "shop": {
+   "file": "assets/shop/giftshop.webp",
+   "size": [
+    2048,
+    2304
+   ],
+   "shadow": [
+    0,
+    0.0,
+    0.125,
+    0.11111
+   ],
+   "items": {
+    "sunflower-mix-cemetery-saddle": {
+     "uv": [
+      0.00293,
+      0.78038,
+      0.19678,
+      0.88585
+     ],
+     "h": 0.337,
+     "w": 0.55,
+     "stand": false,
+     "tms": "/images/flowers/flowers-sd2222.jpg"
+    },
+    "sunflower-saddle-and-bouquet": {
+     "uv": [
+      0.20898,
+      0.78038,
+      0.39014,
+      0.9974
+     ],
+     "h": 0.6,
+     "w": 0.445,
+     "stand": false,
+     "tms": "/images/flowers/flowers-1sd2222-1md2223.webp"
+    },
+    "wildflower-mix-bouquet": {
+     "uv": [
+      0.40234,
+      0.78038,
+      0.59619,
+      0.96918
+     ],
+     "h": 0.55,
+     "w": 0.502,
+     "stand": false,
+     "tms": "/images/flowers/flowers-md2320.jpg"
+    },
+    "poinsettia-pinecone-wreath": {
+     "uv": [
+      0.60205,
+      0.78038,
+      0.7959,
+      0.97309
+     ],
+     "h": 0.6,
+     "w": 0.536,
+     "stand": false,
+     "tms": "/images/flowers/flowers-1wr2806-1ac2880.webp"
+    },
+    "herringbone-cross-medallion": {
+     "uv": [
+      0.80176,
+      0.78038,
+      0.99561,
+      0.95182
+     ],
+     "h": 0.2,
+     "w": 0.201,
+     "stand": true,
+     "tms": "/images/medallions/herringbone-cross.webp"
+    },
+    "praying-hands-medallion": {
+     "uv": [
+      0.00293,
+      0.55816,
+      0.19678,
+      0.73003
+     ],
+     "h": 0.2,
+     "w": 0.201,
+     "stand": true,
+     "tms": "/images/medallions/praying-hands-left.webp"
+    },
+    "faith-of-our-fathers-medallion": {
+     "uv": [
+      0.20264,
+      0.55816,
+      0.39648,
+      0.73047
+     ],
+     "h": 0.2,
+     "w": 0.2,
+     "stand": true,
+     "tms": "/images/medallions/faith-of-our-fathers.webp"
+    },
+    "mothers-love-medallion": {
+     "uv": [
+      0.40234,
+      0.55816,
+      0.59619,
+      0.73177
+     ],
+     "h": 0.2,
+     "w": 0.199,
+     "stand": true,
+     "tms": "/images/medallions/mothers-gaze.webp"
+    },
+    "ceramic-photo-oval-ov101": {
+     "uv": [
+      0.6123,
+      0.55816,
+      0.78564,
+      0.77517
+     ],
+     "h": 0.24,
+     "w": 0.17,
+     "stand": true,
+     "tms": "/images/porcelains-unlimited/oval.png"
+    },
+    "ceramic-photo-round-ro131": {
+     "uv": [
+      0.80176,
+      0.55816,
+      0.99561,
+      0.74436
+     ],
+     "h": 0.22,
+     "w": 0.204,
+     "stand": true,
+     "tms": "/images/porcelains-unlimited/round.png"
+    },
+    "ceramic-photo-heart-he200": {
+     "uv": [
+      0.00293,
+      0.33594,
+      0.19678,
+      0.44792
+     ],
+     "h": 0.2,
+     "w": 0.308,
+     "stand": true,
+     "tms": "/images/porcelains-unlimited/heart.png"
+    },
+    "ceramic-photo-rectangle-re120": {
+     "uv": [
+      0.20703,
+      0.33594,
+      0.3916,
+      0.55295
+     ],
+     "h": 0.26,
+     "w": 0.197,
+     "stand": true,
+     "tms": "/images/porcelains-unlimited/rectangle.png"
+    },
+    "metal-upright-memorial-vase-classic": {
+     "uv": [
+      0.45068,
+      0.33594,
+      0.54785,
+      0.55295
+     ],
+     "h": 0.3,
+     "w": 0.119,
+     "stand": false,
+     "tms": "/images/metal/metal-upright-memorial-vase-classic.jpg"
+    },
+    "metal-upright-memorial-vase-regal-cross": {
+     "uv": [
+      0.65479,
+      0.33594,
+      0.74316,
+      0.55295
+     ],
+     "h": 0.3,
+     "w": 0.109,
+     "stand": false,
+     "tms": "/images/metal/metal-upright-memorial-vase-regal-cross.jpg"
+    },
+    "metal-lawn-flush-ground-vase-crown-ground": {
+     "uv": [
+      0.85986,
+      0.33594,
+      0.9375,
+      0.55295
+     ],
+     "h": 0.36,
+     "w": 0.114,
+     "stand": false,
+     "tms": "/images/metal/metal-lawn-flush-ground-vase-crown-ground.jpg"
+    },
+    "metal-memorial-light-latin-cross": {
+     "uv": [
+      0.07129,
+      0.11372,
+      0.12793,
+      0.33073
+     ],
+     "h": 0.42,
+     "w": 0.097,
+     "stand": false,
+     "tms": "/images/metal/metal-memorial-light-latin-cross.jpg"
+    },
+    "metal-eternity-urn-pearl": {
+     "uv": [
+      0.20264,
+      0.11372,
+      0.39648,
+      0.31684
+     ],
+     "h": 0.28,
+     "w": 0.238,
+     "stand": false,
+     "tms": "/images/metal/metal-eternity-urn-pearl.jpg"
+    },
+    "metal-aria-urn-tree-of-life": {
+     "uv": [
+      0.40234,
+      0.11372,
+      0.59619,
+      0.2947
+     ],
+     "h": 0.3,
+     "w": 0.286,
+     "stand": false,
+     "tms": "/images/metal/metal-aria-urn-tree-of-life.jpg"
+    },
+    "metal-cloisonne-urn-floral-blue": {
+     "uv": [
+      0.61377,
+      0.11372,
+      0.78418,
+      0.33073
+     ],
+     "h": 0.28,
+     "w": 0.195,
+     "stand": false,
+     "tms": "/images/metal/metal-cloisonne-urn-floral-blue.jpg"
+    },
+    "metal-legacy-urn-legacy-200": {
+     "uv": [
+      0.82471,
+      0.11372,
+      0.97266,
+      0.33073
+     ],
+     "h": 0.27,
+     "w": 0.164,
+     "stand": false,
+     "tms": "/images/metal/metal-legacy-urn-legacy-200.jpg"
+    }
+   }
+  },
+  "acc": {
+   "file": "assets/shop/accessories.webp",
+   "size": [
+    2048,
+    2304
+   ],
+   "shadow": [
+    0,
+    0.0,
+    0.125,
+    0.11111
+   ],
+   "items": {
+    "metal-wall-mount-vase-tribute": {
+     "uv": [
+      0.05029,
+      0.78038,
+      0.14941,
+      0.9974
+     ],
+     "h": 0.36,
+     "w": 0.146,
+     "stand": false,
+     "tms": "/images/metal/metal-wall-mount-vase-tribute.jpg"
+    },
+    "metal-wall-mount-vase-small-patriot": {
+     "uv": [
+      0.22217,
+      0.78038,
+      0.37646,
+      0.9974
+     ],
+     "h": 0.36,
+     "w": 0.228,
+     "stand": false,
+     "tms": "/images/metal/metal-wall-mount-vase-small-patriot.jpg"
+    },
+    "metal-wall-mount-vase-monarch": {
+     "uv": [
+      0.40234,
+      0.78038,
+      0.59619,
+      0.98741
+     ],
+     "h": 0.36,
+     "w": 0.3,
+     "stand": false,
+     "tms": "/images/metal/metal-wall-mount-vase-monarch.jpg"
+    },
+    "metal-upright-memorial-vase-gem": {
+     "uv": [
+      0.65283,
+      0.78038,
+      0.74463,
+      0.9974
+     ],
+     "h": 0.34,
+     "w": 0.128,
+     "stand": false,
+     "tms": "/images/metal/metal-upright-memorial-vase-gem.jpg"
+    },
+    "metal-memorial-light-dome": {
+     "uv": [
+      0.8667,
+      0.78038,
+      0.93066,
+      0.9974
+     ],
+     "h": 0.4,
+     "w": 0.105,
+     "stand": false,
+     "tms": "/images/metal/metal-memorial-light-dome.jpg"
+    },
+    "metal-memorial-light-greek-cross": {
+     "uv": [
+      0.07178,
+      0.55816,
+      0.12793,
+      0.77517
+     ],
+     "h": 0.42,
+     "w": 0.097,
+     "stand": false,
+     "tms": "/images/metal/metal-memorial-light-greek-cross.jpg"
+    },
+    "metal-memorial-light-orthodox-cross": {
+     "uv": [
+      0.27148,
+      0.55816,
+      0.32715,
+      0.77517
+     ],
+     "h": 0.42,
+     "w": 0.096,
+     "stand": false,
+     "tms": "/images/metal/metal-memorial-light-orthodox-cross.jpg"
+    },
+    "metal-memorial-light-star-of-david": {
+     "uv": [
+      0.4707,
+      0.55816,
+      0.52734,
+      0.77517
+     ],
+     "h": 0.42,
+     "w": 0.097,
+     "stand": false,
+     "tms": "/images/metal/metal-memorial-light-star-of-david.jpg"
+    },
+    "metal-keepsake-red-heart": {
+     "uv": [
+      0.60205,
+      0.55816,
+      0.7959,
+      0.75694
+     ],
+     "h": 0.18,
+     "w": 0.156,
+     "stand": false,
+     "tms": "/images/metal/metal-keepsake-red-heart.jpg"
+    },
+    "metal-keepsake-rose-stems": {
+     "uv": [
+      0.80176,
+      0.55816,
+      0.99561,
+      0.60764
+     ],
+     "h": 0.103,
+     "w": 0.36,
+     "stand": true,
+     "tms": "/images/metal/metal-keepsake-rose-stems.jpg"
+    },
+    "metal-keepsake-urn-pendant-oval": {
+     "uv": [
+      0.02783,
+      0.33594,
+      0.17188,
+      0.55295
+     ],
+     "h": 0.24,
+     "w": 0.142,
+     "stand": false,
+     "tms": "/images/metal/metal-keepsake-urn-pendant-oval.jpg"
+    },
+    "metal-keepsake-heart-stands": {
+     "uv": [
+      0.20264,
+      0.33594,
+      0.39648,
+      0.52691
+     ],
+     "h": 0.16,
+     "w": 0.144,
+     "stand": false,
+     "tms": "/images/metal/metal-keepsake-heart-stands.jpg"
+    },
+    "metal-star-flag-holder": {
+     "uv": [
+      0.47852,
+      0.33594,
+      0.51953,
+      0.55295
+     ],
+     "h": 0.5,
+     "w": 0.084,
+     "stand": false,
+     "tms": "/images/metal/metal-star-flag-holder.jpg"
+    },
+    "metal-emblem-antiqued-brass": {
+     "uv": [
+      0.60205,
+      0.33594,
+      0.7959,
+      0.42925
+     ],
+     "h": 0.173,
+     "w": 0.32,
+     "stand": true,
+     "tms": "/images/metal/metal-emblem-antiqued-brass.jpg"
+    },
+    "metal-cremation-core-hole-cover-with-vase-mount": {
+     "uv": [
+      0.83887,
+      0.33594,
+      0.9585,
+      0.55295
+     ],
+     "h": 0.4,
+     "w": 0.196,
+     "stand": false,
+     "tms": "/images/metal/metal-cremation-core-hole-cover-with-vase-mount.jpg"
+    },
+    "metal-lawn-flush-ground-vase-classic-ground": {
+     "uv": [
+      0.05518,
+      0.11372,
+      0.14404,
+      0.33073
+     ],
+     "h": 0.36,
+     "w": 0.131,
+     "stand": false,
+     "tms": "/images/metal/metal-lawn-flush-ground-vase-classic-ground.jpg"
+    },
+    "metal-sundance-urn-cherry-blossom": {
+     "uv": [
+      0.20264,
+      0.11372,
+      0.39648,
+      0.27865
+     ],
+     "h": 0.28,
+     "w": 0.293,
+     "stand": false,
+     "tms": "/images/metal/metal-sundance-urn-cherry-blossom.jpg"
+    },
+    "metal-glenwood-urn-blue-marble": {
+     "uv": [
+      0.4165,
+      0.11372,
+      0.58203,
+      0.33073
+     ],
+     "h": 0.28,
+     "w": 0.19,
+     "stand": false,
+     "tms": "/images/metal/metal-glenwood-urn-blue-marble.jpg"
+    },
+    "metal-elite-urn-onyx": {
+     "uv": [
+      0.60645,
+      0.11372,
+      0.79102,
+      0.33073
+     ],
+     "h": 0.28,
+     "w": 0.212,
+     "stand": false,
+     "tms": "/images/metal/metal-elite-urn-onyx.jpg"
+    },
+    "metal-companion-life-canvas-left": {
+     "uv": [
+      0.81543,
+      0.11372,
+      0.98193,
+      0.33073
+     ],
+     "h": 0.26,
+     "w": 0.177,
+     "stand": false,
+     "tms": "/images/metal/metal-companion-life-canvas-left.jpg"
+    }
+   }
+  }
+ }
+}

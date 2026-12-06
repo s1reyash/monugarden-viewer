@@ -1,0 +1,21 @@
+{
+ "pano": {
+  "file": "horizon_pano.jpg",
+  "origin": [
+   0.0,
+   0.0,
+   1.6
+  ],
+  "camRotEulerDeg": [
+   90,
+   0,
+   -90
+  ],
+  "nearHiddenWithin_m": 140.0
+ },
+ "env": {
+  "file": "env_1k.hdr",
+  "hdriRotZdeg": 200.0
+ },
+ "_note": "No ground bake: lawn + granite plaza are geometry inside rosary_web.glb (lawn 280 m square)."
+}

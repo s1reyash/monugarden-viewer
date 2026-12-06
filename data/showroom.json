@@ -1,0 +1,3103 @@
+{
+ "version": "rev11-1",
+ "units": "metres",
+ "coordinateSystem": "Blender world: +X east, +Y north (toward conservatory), +Z up",
+ "eyeHeight": 1.6,
+ "walkSpeed": 2.2,
+ "entryNode": "sgate",
+ "overview": {
+  "position": [
+   0,
+   -80,
+   36
+  ],
+  "target": [
+   0,
+   -8,
+   0
+  ]
+ },
+ "sun": {
+  "directionBlender": [
+   0.8365,
+   0.2241,
+   -0.5
+  ],
+  "note": "direction the light travels"
+ },
+ "displays": [
+  {
+   "id": "kurz",
+   "label": "KURZ",
+   "title": "KURZ",
+   "design": "Companion upright \u00b7 Jet Black",
+   "blenderObject": "MON_kurz_companion_upright_jet_black",
+   "position": [
+    0.0,
+    4.0,
+    0.034
+   ],
+   "rotZdeg": 0.0,
+   "front": [
+    0.0,
+    -1.0
+   ],
+   "topZ": 1.22,
+   "hotspot": [
+    0.0,
+    4.0,
+    1.77
+   ],
+   "viewNode": "view_kurz",
+   "lookAt": [
+    0.0,
+    4.0,
+    0.756
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "anderson",
+   "label": "ANDERSON",
+   "title": "ANDERSON",
+   "design": "Tablet \u00b7 India Red",
+   "blenderObject": "MON_anderson_tablet_india_red",
+   "position": [
+    -6.364,
+    10.364,
+    0.04
+   ],
+   "rotZdeg": 45.0,
+   "front": [
+    0.7071,
+    -0.7071
+   ],
+   "topZ": 0.853,
+   "hotspot": [
+    -6.364,
+    10.364,
+    1.403
+   ],
+   "viewNode": "view_anderson",
+   "lookAt": [
+    -6.364,
+    10.364,
+    0.529
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "smith",
+   "label": "SMITH",
+   "title": "SMITH",
+   "design": "Heart \u00b7 Blue Pearl",
+   "blenderObject": "MON_smith_heart_blue_pearl",
+   "position": [
+    6.364,
+    10.364,
+    0.04
+   ],
+   "rotZdeg": -45.0,
+   "front": [
+    -0.7071,
+    -0.7071
+   ],
+   "topZ": 0.984,
+   "hotspot": [
+    6.364,
+    10.364,
+    1.534
+   ],
+   "viewNode": "view_smith",
+   "lookAt": [
+    6.364,
+    10.364,
+    0.61
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "miller",
+   "label": "MILLER",
+   "title": "MILLER",
+   "design": "Serp top \u00b7 Salisbury Pink",
+   "blenderObject": "MON_miller_serp_top_salisbury_pink",
+   "position": [
+    -6.364,
+    -2.364,
+    0.04
+   ],
+   "rotZdeg": 135.0,
+   "front": [
+    0.7071,
+    0.7071
+   ],
+   "topZ": 0.847,
+   "hotspot": [
+    -6.364,
+    -2.364,
+    1.397
+   ],
+   "viewNode": "view_miller",
+   "lookAt": [
+    -6.364,
+    -2.364,
+    0.525
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "johnson",
+   "label": "JOHNSON",
+   "title": "JOHNSON",
+   "design": "Tall upright \u00b7 Barre Gray",
+   "blenderObject": "MON_johnson_tall_upright_barre_gray",
+   "position": [
+    6.364,
+    -2.364,
+    0.04
+   ],
+   "rotZdeg": -135.0,
+   "front": [
+    -0.7071,
+    0.7071
+   ],
+   "topZ": 1.279,
+   "hotspot": [
+    6.364,
+    -2.364,
+    1.829
+   ],
+   "viewNode": "view_johnson",
+   "lookAt": [
+    6.364,
+    -2.364,
+    0.793
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "williams",
+   "label": "WILLIAMS",
+   "title": "WILLIAMS",
+   "design": "Memorial bench \u00b7 Jet Black",
+   "blenderObject": "MON_williams_memorial_bench_jet_black",
+   "position": [
+    13.3,
+    4.0,
+    0.04
+   ],
+   "rotZdeg": -90.0,
+   "front": [
+    -1.0,
+    -0.0
+   ],
+   "topZ": 0.523,
+   "hotspot": [
+    13.3,
+    4.0,
+    1.073
+   ],
+   "viewNode": "view_williams",
+   "lookAt": [
+    13.3,
+    4.0,
+    0.35
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "davis",
+   "label": "DAVIS",
+   "title": "DAVIS",
+   "design": "Slant \u00b7 Salisbury Pink",
+   "blenderObject": "MON_davis_slant_salisbury_pink",
+   "position": [
+    -13.3,
+    4.0,
+    0.04
+   ],
+   "rotZdeg": 90.0,
+   "front": [
+    1.0,
+    -0.0
+   ],
+   "topZ": 0.548,
+   "hotspot": [
+    -13.3,
+    4.0,
+    1.098
+   ],
+   "viewNode": "view_davis",
+   "lookAt": [
+    -13.3,
+    4.0,
+    0.35
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "wilson",
+   "label": "WILSON",
+   "title": "WILSON",
+   "design": "Flat bevel marker \u00b7 Jet Black",
+   "blenderObject": "MON_wilson_flat_bevel_marker_jet_black",
+   "position": [
+    1.95,
+    -3.65,
+    0.04
+   ],
+   "rotZdeg": 0.0,
+   "front": [
+    0.0,
+    -1.0
+   ],
+   "topZ": 0.192,
+   "hotspot": [
+    1.95,
+    -3.65,
+    0.742
+   ],
+   "viewNode": "view_wilson",
+   "lookAt": [
+    1.95,
+    -3.65,
+    0.35
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "brown",
+   "label": "BROWN",
+   "title": "BROWN",
+   "design": "Flat bevel marker \u00b7 Barre Gray",
+   "blenderObject": "MON_brown_flat_bevel_marker_barre_gray",
+   "position": [
+    -1.95,
+    -3.65,
+    0.04
+   ],
+   "rotZdeg": 0.0,
+   "front": [
+    0.0,
+    -1.0
+   ],
+   "topZ": 0.192,
+   "hotspot": [
+    -1.95,
+    -3.65,
+    0.742
+   ],
+   "viewNode": "view_brown",
+   "lookAt": [
+    -1.95,
+    -3.65,
+    0.35
+   ],
+   "inside": false,
+   "court": false
+  },
+  {
+   "id": "garcia",
+   "label": "GARCIA",
+   "title": "GARCIA",
+   "design": "Serp top \u00b7 India Red (conservatory)",
+   "blenderObject": "MON_garcia_serp_top_india_red_INSIDE",
+   "position": [
+    -4.2,
+    25.0,
+    0.1
+   ],
+   "rotZdeg": 0.0,
+   "front": [
+    0.0,
+    -1.0
+   ],
+   "topZ": 1.104,
+   "hotspot": [
+    -4.2,
+    25.0,
+    1.654
+   ],
+   "viewNode": "view_garcia",
+   "lookAt": [
+    -4.2,
+    25.0,
+    0.684
+   ],
+   "inside": true,
+   "court": false
+  },
+  {
+   "id": "thompson",
+   "label": "THOMPSON",
+   "title": "THOMPSON",
+   "design": "Tablet \u00b7 Blue Pearl (conservatory)",
+   "blenderObject": "MON_thompson_tablet_blue_pearl_INSIDE",
+   "position": [
+    4.2,
+    25.0,
+    0.1
+   ],
+   "rotZdeg": 0.0,
+   "front": [
+    0.0,
+    -1.0
+   ],
+   "topZ": 0.962,
+   "hotspot": [
+    4.2,
+    25.0,
+    1.512
+   ],
+   "viewNode": "view_thompson",
+   "lookAt": [
+    4.2,
+    25.0,
+    0.596
+   ],
+   "inside": true,
+   "court": false
+  },
+  {
+   "id": "whitfield",
+   "label": "WHITFIELD",
+   "title": "Weeping Angel Bench Estate \u2013 WHITFIELD",
+   "design": "Weeping Angel Bench Estate \u00b7 Paradiso",
+   "blenderObject": "MON_rev10_A_whitfield",
+   "position": [
+    -13.2,
+    -24.5,
+    0.0
+   ],
+   "rotZdeg": 90.0,
+   "front": [
+    1.0,
+    -0.0
+   ],
+   "topZ": 1.943,
+   "hotspot": [
+    -13.2,
+    -24.5,
+    2.493
+   ],
+   "viewNode": "view_whitfield",
+   "lookAt": [
+    -13.2,
+    -24.5,
+    1.205
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "foster",
+   "label": "FOSTER",
+   "title": "STS004 Slant Marker with Column \u2013 FOSTER",
+   "design": "STS004 Slant Marker with Column (GMW p.60) \u00b7 Salisbury Pink",
+   "blenderObject": "MON_rev10_STS004_foster",
+   "position": [
+    -13.2,
+    -30.5,
+    0.0
+   ],
+   "rotZdeg": 90.0,
+   "front": [
+    1.0,
+    -0.0
+   ],
+   "topZ": 0.864,
+   "hotspot": [
+    -13.2,
+    -30.5,
+    1.414
+   ],
+   "viewNode": "view_foster",
+   "lookAt": [
+    -13.2,
+    -30.5,
+    0.536
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "bennett",
+   "label": "BENNETT",
+   "title": "PLU06 Designer Upright \u2013 BENNETT",
+   "design": "PLU06 Designer Upright (GMW p.16) \u00b7 Jet Black",
+   "blenderObject": "MON_rev10_PLU06_bennett",
+   "position": [
+    -13.2,
+    -37.0,
+    0.0
+   ],
+   "rotZdeg": 90.0,
+   "front": [
+    1.0,
+    -0.0
+   ],
+   "topZ": 1.394,
+   "hotspot": [
+    -13.2,
+    -37.0,
+    1.944
+   ],
+   "viewNode": "view_bennett",
+   "lookAt": [
+    -13.2,
+    -37.0,
+    0.864
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "hayes",
+   "label": "HAYES",
+   "title": "BB05 Bird Bath \u2013 HAYES",
+   "design": "BB05 Bird Bath (GMW p.52) \u00b7 Salisbury Pink",
+   "blenderObject": "MON_rev10_BB05_hayes",
+   "position": [
+    -13.2,
+    -42.5,
+    0.0
+   ],
+   "rotZdeg": 90.0,
+   "front": [
+    1.0,
+    -0.0
+   ],
+   "topZ": 0.61,
+   "hotspot": [
+    -13.2,
+    -42.5,
+    1.16
+   ],
+   "viewNode": "view_hayes",
+   "lookAt": [
+    -13.2,
+    -42.5,
+    0.378
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "reynolds",
+   "label": "REYNOLDS",
+   "title": "Stacked Heart \u2013 REYNOLDS",
+   "design": "Stacked Heart (GMW p.24) \u00b7 Jet Black",
+   "blenderObject": "MON_rev10_HEART_reynolds",
+   "position": [
+    13.2,
+    -18.5,
+    0.0
+   ],
+   "rotZdeg": -90.0,
+   "front": [
+    -1.0,
+    -0.0
+   ],
+   "topZ": 1.258,
+   "hotspot": [
+    13.2,
+    -18.5,
+    1.808
+   ],
+   "viewNode": "view_reynolds",
+   "lookAt": [
+    13.2,
+    -18.5,
+    0.78
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "mercer",
+   "label": "CRUZ",
+   "title": "Custom Serpentine Companion \u2013 CRUZ",
+   "design": "Custom Serpentine Companion with Cross \u00b7 Top Black P5 \u00b7 rock-pitch base, two vases",
+   "blenderObject": "MON_rev10_B_mercer",
+   "position": [
+    13.2,
+    -24.5,
+    0.0
+   ],
+   "rotZdeg": -90.0,
+   "front": [
+    -1.0,
+    -0.0
+   ],
+   "topZ": 0.914,
+   "hotspot": [
+    13.2,
+    -24.5,
+    1.46
+   ],
+   "viewNode": "view_mercer",
+   "lookAt": [
+    13.2,
+    -24.5,
+    0.55
+   ],
+   "inside": false,
+   "court": true,
+   "build": {
+    "kind": "cruz",
+    "dir": "assets/displays/cruz/",
+    "clear": [
+     12.72,
+     13.68,
+     -25.68,
+     -23.32
+    ],
+    "ground": [
+     12.54964,
+     16.13851,
+     -25.97864,
+     -22.85725
+    ]
+   }
+  },
+  {
+   "id": "coleman",
+   "label": "COLEMAN",
+   "title": "HM06 Classic Upright \u2013 COLEMAN",
+   "design": "HM06 Classic Upright (GMW p.39) \u00b7 India Red",
+   "blenderObject": "MON_rev10_HM06_coleman",
+   "position": [
+    13.2,
+    -30.5,
+    0.0
+   ],
+   "rotZdeg": -90.0,
+   "front": [
+    -1.0,
+    -0.0
+   ],
+   "topZ": 0.776,
+   "hotspot": [
+    13.2,
+    -30.5,
+    1.326
+   ],
+   "viewNode": "view_coleman",
+   "lookAt": [
+    13.2,
+    -30.5,
+    0.481
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "sullivan",
+   "label": "SULLIVAN",
+   "title": "CD3032 Cremation Memorial \u2013 SULLIVAN",
+   "design": "CD3032 Cremation Memorial (GMW p.31) \u00b7 Barre Gray",
+   "blenderObject": "MON_rev10_CD3032_sullivan",
+   "position": [
+    13.2,
+    -37.0,
+    0.0
+   ],
+   "rotZdeg": -90.0,
+   "front": [
+    -1.0,
+    -0.0
+   ],
+   "topZ": 1.084,
+   "hotspot": [
+    13.2,
+    -37.0,
+    1.634
+   ],
+   "viewNode": "view_sullivan",
+   "lookAt": [
+    13.2,
+    -37.0,
+    0.672
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "parker",
+   "label": "PARKER",
+   "title": "RUSC04 Rustic Bench \u2013 PARKER",
+   "design": "RUSC04 Rustic Bench (GMW p.36) \u00b7 Barre Gray",
+   "blenderObject": "MON_rev10_RUSC04_parker",
+   "position": [
+    13.2,
+    -42.5,
+    0.0
+   ],
+   "rotZdeg": -90.0,
+   "front": [
+    -1.0,
+    -0.0
+   ],
+   "topZ": 0.47,
+   "hotspot": [
+    13.2,
+    -42.5,
+    1.02
+   ],
+   "viewNode": "view_parker",
+   "lookAt": [
+    13.2,
+    -42.5,
+    0.35
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "harrington",
+   "label": "HARRINGTON",
+   "title": "Estate Angel Memorial \u2013 HARRINGTON",
+   "design": "Estate Angel Memorial \u00b7 Vizag Blue & Carrara",
+   "blenderObject": "MON_rev10_D_harrington",
+   "position": [
+    0.0,
+    -31.0,
+    0.0
+   ],
+   "rotZdeg": 0.0,
+   "front": [
+    0.0,
+    -1.0
+   ],
+   "topZ": 3.925,
+   "hotspot": [
+    0.0,
+    -31.0,
+    4.475
+   ],
+   "viewNode": "view_harrington",
+   "lookAt": [
+    0.0,
+    -31.0,
+    2.433
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "callahan",
+   "label": "CALLAHAN",
+   "title": "Celtic Cross 18138 Walker D \u2013 CALLAHAN",
+   "design": "Celtic Cross 18138 Walker D \u00b7 Georgia Grey",
+   "blenderObject": "MON_rev10_C_callahan",
+   "position": [
+    -13.2,
+    -18.5,
+    0.0
+   ],
+   "rotZdeg": 90.0,
+   "front": [
+    1.0,
+    -0.0
+   ],
+   "topZ": 1.219,
+   "hotspot": [
+    -13.2,
+    -18.5,
+    1.769
+   ],
+   "viewNode": "view_callahan",
+   "lookAt": [
+    -13.2,
+    -18.5,
+    0.756
+   ],
+   "inside": false,
+   "court": true
+  },
+  {
+   "id": "angel_wing_scan",
+   "label": "Horseshoe upright with vases",
+   "title": "Horseshoe upright with vases",
+   "design": "Horseshoe upright \u00b7 Georgia Grey \u00b7 rock-pitch base \u00b7 two vases",
+   "position": [
+    -12.45,
+    -8.45,
+    0.0
+   ],
+   "rotZdeg": 135.0,
+   "front": [
+    0.7071,
+    0.7071
+   ],
+   "topZ": 0.762,
+   "hotspot": [
+    -12.45,
+    -8.45,
+    1.312
+   ],
+   "viewNode": "view_angel_wing_scan",
+   "lookAt": [
+    -12.45,
+    -8.45,
+    0.45
+   ],
+   "inside": false,
+   "court": false,
+   "build": {
+    "kind": "upright",
+    "dir": "assets/displays/horseshoe/",
+    "granite": "georgia_grey",
+    "die": {
+     "w": 22,
+     "d": 6,
+     "h": 24,
+     "top": {
+      "shape": "horseshoe",
+      "spring": 25
+     }
+    },
+    "base": {
+     "w": 36,
+     "d": 12,
+     "h": 6,
+     "finish": "rockpitch"
+    },
+    "foundation": {
+     "w": 42,
+     "d": 18,
+     "h": 4
+    },
+    "vases": [
+     {
+      "shape": "tapered",
+      "x": -14.5,
+      "bottom": 4,
+      "top": 5,
+      "h": 9
+     },
+     {
+      "shape": "tapered",
+      "x": 14.5,
+      "bottom": 4,
+      "top": 5,
+      "h": 9
+     }
+    ],
+    "front": "front.webp",
+    "dropNodes": [
+     "T_W2_angel_wing_scan"
+    ],
+    "ground": [
+     -14.20166,
+     -9.00065,
+     -10.39941,
+     -6.50264
+    ]
+   }
+  },
+  {
+   "id": "upright_19412",
+   "label": "Bahama Blue serpentine companion",
+   "title": "Bahama Blue serpentine companion",
+   "design": "Companion upright \u00b7 Bahama Blue \u00b7 rock-pitch base \u00b7 two vases",
+   "position": [
+    12.45,
+    -8.45,
+    0.0
+   ],
+   "rotZdeg": -135.0,
+   "front": [
+    -0.7071,
+    0.7071
+   ],
+   "topZ": 0.914,
+   "hotspot": [
+    12.45,
+    -8.45,
+    1.464
+   ],
+   "viewNode": "view_upright_19412",
+   "lookAt": [
+    12.45,
+    -8.45,
+    0.55
+   ],
+   "inside": false,
+   "court": false,
+   "build": {
+    "kind": "upright",
+    "dir": "assets/displays/bahama_companion/",
+    "granite": "bahama_blue",
+    "die": {
+     "w": 48,
+     "d": 8,
+     "h": 28,
+     "top": {
+      "shape": "serpentine",
+      "end": 19,
+      "flat": 10
+     }
+    },
+    "base": {
+     "w": 66,
+     "d": 14,
+     "h": 8,
+     "finish": "ptpm",
+     "margin": 2
+    },
+    "foundation": {
+     "w": 72,
+     "d": 20,
+     "h": 4
+    },
+    "vases": [
+     {
+      "shape": "round",
+      "x": -28.5,
+      "w": 6,
+      "h": 10
+     },
+     {
+      "shape": "round",
+      "x": 28.5,
+      "w": 6,
+      "h": 10
+     }
+    ],
+    "front": "front.webp",
+    "back": "back.webp",
+    "dropNodes": [
+     "T_E2_upright_19412_horn"
+    ],
+    "ground": [
+     10.6014,
+     15.19857,
+     -10.30256,
+     -6.59949
+    ]
+   }
+  }
+ ],
+ "nodes": {
+  "main_-12.6": [
+   0,
+   -12.6
+  ],
+  "main_-9.5": [
+   0,
+   -9.5
+  ],
+  "main_-7": [
+   0,
+   -7.0
+  ],
+  "main_-2.3": [
+   0,
+   -2.3
+  ],
+  "main_-0.4": [
+   0,
+   -0.4
+  ],
+  "main_8.4": [
+   0,
+   8.4
+  ],
+  "main_10.6": [
+   0,
+   10.6
+  ],
+  "main_13": [
+   0,
+   13.0
+  ],
+  "main_14.8": [
+   0,
+   14.8
+  ],
+  "main_16.5": [
+   0,
+   16.5
+  ],
+  "gate": [
+   0,
+   -13.4
+  ],
+  "plaza_0": [
+   0.0,
+   1.7
+  ],
+  "plaza_1": [
+   1.52,
+   2.48
+  ],
+  "plaza_2": [
+   2.3,
+   4.0
+  ],
+  "plaza_3": [
+   1.52,
+   5.52
+  ],
+  "plaza_4": [
+   0.0,
+   6.3
+  ],
+  "plaza_5": [
+   -1.52,
+   5.52
+  ],
+  "plaza_6": [
+   -2.3,
+   4.0
+  ],
+  "plaza_7": [
+   -1.52,
+   2.48
+  ],
+  "cross_-6": [
+   -6.0,
+   4.0
+  ],
+  "cross_-3.9": [
+   -3.9,
+   4.0
+  ],
+  "cross_3.9": [
+   3.9,
+   4.0
+  ],
+  "cross_6": [
+   6.0,
+   4.0
+  ],
+  "ring_-90": [
+   0.0,
+   -5.0
+  ],
+  "ring_-75": [
+   2.329,
+   -4.693
+  ],
+  "ring_-60": [
+   4.5,
+   -3.794
+  ],
+  "ring_-30": [
+   7.794,
+   -0.5
+  ],
+  "ring_-15": [
+   8.693,
+   1.671
+  ],
+  "ring_0": [
+   9.0,
+   4.0
+  ],
+  "ring_15": [
+   8.693,
+   6.329
+  ],
+  "ring_30": [
+   7.794,
+   8.5
+  ],
+  "ring_60": [
+   4.5,
+   11.794
+  ],
+  "ring_75": [
+   2.329,
+   12.693
+  ],
+  "ring_90": [
+   0.0,
+   13.0
+  ],
+  "ring_105": [
+   -2.329,
+   12.693
+  ],
+  "ring_120": [
+   -4.5,
+   11.794
+  ],
+  "ring_150": [
+   -7.794,
+   8.5
+  ],
+  "ring_165": [
+   -8.693,
+   6.329
+  ],
+  "ring_180": [
+   -9.0,
+   4.0
+  ],
+  "ring_195": [
+   -8.693,
+   1.671
+  ],
+  "ring_210": [
+   -7.794,
+   -0.5
+  ],
+  "ring_240": [
+   -4.5,
+   -3.794
+  ],
+  "ring_255": [
+   -2.329,
+   -4.693
+  ],
+  "outer_-90": [
+   0.0,
+   -11.0
+  ],
+  "outer_-80": [
+   2.605,
+   -10.772
+  ],
+  "outer_-70": [
+   5.13,
+   -10.095
+  ],
+  "outer_-60": [
+   7.5,
+   -8.99
+  ],
+  "outer_-50": [
+   9.642,
+   -7.491
+  ],
+  "outer_-40": [
+   11.491,
+   -5.642
+  ],
+  "outer_-30": [
+   12.99,
+   -3.5
+  ],
+  "outer_-20": [
+   14.095,
+   -1.13
+  ],
+  "outer_-10": [
+   14.772,
+   1.395
+  ],
+  "outer_0": [
+   15.0,
+   4.0
+  ],
+  "outer_10": [
+   14.772,
+   6.605
+  ],
+  "outer_20": [
+   14.095,
+   9.13
+  ],
+  "outer_30": [
+   12.99,
+   11.5
+  ],
+  "outer_40": [
+   11.491,
+   13.642
+  ],
+  "outer_50": [
+   9.642,
+   15.491
+  ],
+  "outer_60": [
+   7.5,
+   16.99
+  ],
+  "outer_70": [
+   5.13,
+   18.095
+  ],
+  "outer_80": [
+   2.605,
+   18.772
+  ],
+  "outer_90": [
+   0.0,
+   19.0
+  ],
+  "outer_100": [
+   -2.605,
+   18.772
+  ],
+  "outer_110": [
+   -5.13,
+   18.095
+  ],
+  "outer_120": [
+   -7.5,
+   16.99
+  ],
+  "outer_130": [
+   -9.642,
+   15.491
+  ],
+  "outer_140": [
+   -11.491,
+   13.642
+  ],
+  "outer_150": [
+   -12.99,
+   11.5
+  ],
+  "outer_160": [
+   -14.095,
+   9.13
+  ],
+  "outer_170": [
+   -14.772,
+   6.605
+  ],
+  "outer_180": [
+   -15.0,
+   4.0
+  ],
+  "outer_190": [
+   -14.772,
+   1.395
+  ],
+  "outer_200": [
+   -14.095,
+   -1.13
+  ],
+  "outer_210": [
+   -12.99,
+   -3.5
+  ],
+  "outer_220": [
+   -11.491,
+   -5.642
+  ],
+  "outer_230": [
+   -9.642,
+   -7.491
+  ],
+  "outer_240": [
+   -7.5,
+   -8.99
+  ],
+  "outer_250": [
+   -5.13,
+   -10.095
+  ],
+  "outer_260": [
+   -2.605,
+   -10.772
+  ],
+  "court_axis_-15": [
+   0,
+   -15.0
+  ],
+  "court_axis_-24.8": [
+   0,
+   -24.8
+  ],
+  "sgate": [
+   0,
+   -45.6
+  ],
+  "sgate_out": [
+   0,
+   -47.3
+  ],
+  "sfore": [
+   0,
+   -49.5
+  ],
+  "fount_0": [
+   0.0,
+   -22.8
+  ],
+  "fount_1": [
+   1.65,
+   -22.358
+  ],
+  "fount_2": [
+   2.858,
+   -21.15
+  ],
+  "fount_3": [
+   3.3,
+   -19.5
+  ],
+  "fount_4": [
+   2.858,
+   -17.85
+  ],
+  "fount_5": [
+   1.65,
+   -16.642
+  ],
+  "fount_6": [
+   0.0,
+   -16.2
+  ],
+  "fount_7": [
+   -1.65,
+   -16.642
+  ],
+  "fount_8": [
+   -2.858,
+   -17.85
+  ],
+  "fount_9": [
+   -3.3,
+   -19.5
+  ],
+  "fount_10": [
+   -2.858,
+   -21.15
+  ],
+  "fount_11": [
+   -1.65,
+   -22.358
+  ],
+  "dfront_-6.2": [
+   -6.2,
+   -35.3
+  ],
+  "dfront_-3": [
+   -3.0,
+   -35.3
+  ],
+  "dfront_0": [
+   0.0,
+   -35.3
+  ],
+  "dfront_3": [
+   3.0,
+   -35.3
+  ],
+  "dfront_6.2": [
+   6.2,
+   -35.3
+  ],
+  "dback_-6.2": [
+   -6.2,
+   -27.0
+  ],
+  "dback_-3": [
+   -3.0,
+   -27.0
+  ],
+  "dback_0": [
+   0.0,
+   -27.0
+  ],
+  "dback_3": [
+   3.0,
+   -27.0
+  ],
+  "dback_6.2": [
+   6.2,
+   -27.0
+  ],
+  "dside_-1_a": [
+   -6.2,
+   -33.0
+  ],
+  "dside_-1_b": [
+   -6.2,
+   -31.0
+  ],
+  "dside_-1_c": [
+   -6.2,
+   -29.0
+  ],
+  "dgap_-1": [
+   -2.94,
+   -31.6
+  ],
+  "dgap_-1_f": [
+   -2.94,
+   -33.6
+  ],
+  "dgap_-1_b": [
+   -2.94,
+   -28.6
+  ],
+  "pool_-1_-45.4": [
+   -2.35,
+   -45.4
+  ],
+  "pool_-1_-44": [
+   -2.35,
+   -44.0
+  ],
+  "pool_-1_-42": [
+   -2.35,
+   -42.0
+  ],
+  "pool_-1_-40": [
+   -2.35,
+   -40.0
+  ],
+  "pool_-1_-38": [
+   -2.35,
+   -38.0
+  ],
+  "pool_-1_-36.2": [
+   -2.35,
+   -36.2
+  ],
+  "loop_-1_-44": [
+   -10.5,
+   -44.0
+  ],
+  "loop_-1_-42.5": [
+   -10.5,
+   -42.5
+  ],
+  "loop_-1_-40": [
+   -10.5,
+   -40.0
+  ],
+  "loop_-1_-37": [
+   -10.5,
+   -37.0
+  ],
+  "loop_-1_-34": [
+   -10.5,
+   -34.0
+  ],
+  "loop_-1_-31": [
+   -10.5,
+   -31.0
+  ],
+  "loop_-1_-27.5": [
+   -10.5,
+   -27.5
+  ],
+  "loop_-1_-24.5": [
+   -10.5,
+   -24.5
+  ],
+  "loop_-1_-21.5": [
+   -10.5,
+   -21.5
+  ],
+  "loop_-1_-18.5": [
+   -10.5,
+   -18.5
+  ],
+  "loop_-1_-16": [
+   -10.5,
+   -16.0
+  ],
+  "xs_-1_4": [
+   -4.0,
+   -44.0
+  ],
+  "xs_-1_6.5": [
+   -6.5,
+   -44.0
+  ],
+  "xs_-1_9": [
+   -9.0,
+   -44.0
+  ],
+  "xn_-1_3": [
+   -3.0,
+   -16.0
+  ],
+  "xn_-1_5.5": [
+   -5.5,
+   -16.0
+  ],
+  "xn_-1_8": [
+   -8.0,
+   -16.0
+  ],
+  "xd_-1": [
+   -8.4,
+   -31.0
+  ],
+  "dside_1_a": [
+   6.2,
+   -33.0
+  ],
+  "dside_1_b": [
+   6.2,
+   -31.0
+  ],
+  "dside_1_c": [
+   6.2,
+   -29.0
+  ],
+  "dgap_1": [
+   2.94,
+   -31.6
+  ],
+  "dgap_1_f": [
+   2.94,
+   -33.6
+  ],
+  "dgap_1_b": [
+   2.94,
+   -28.6
+  ],
+  "pool_1_-45.4": [
+   2.35,
+   -45.4
+  ],
+  "pool_1_-44": [
+   2.35,
+   -44.0
+  ],
+  "pool_1_-42": [
+   2.35,
+   -42.0
+  ],
+  "pool_1_-40": [
+   2.35,
+   -40.0
+  ],
+  "pool_1_-38": [
+   2.35,
+   -38.0
+  ],
+  "pool_1_-36.2": [
+   2.35,
+   -36.2
+  ],
+  "loop_1_-44": [
+   10.5,
+   -44.0
+  ],
+  "loop_1_-42.5": [
+   10.5,
+   -42.5
+  ],
+  "loop_1_-40": [
+   10.5,
+   -40.0
+  ],
+  "loop_1_-37": [
+   10.5,
+   -37.0
+  ],
+  "loop_1_-34": [
+   10.5,
+   -34.0
+  ],
+  "loop_1_-31": [
+   10.5,
+   -31.0
+  ],
+  "loop_1_-27.5": [
+   10.5,
+   -27.5
+  ],
+  "loop_1_-24.5": [
+   10.5,
+   -24.5
+  ],
+  "loop_1_-21.5": [
+   10.5,
+   -21.5
+  ],
+  "loop_1_-18.5": [
+   10.5,
+   -18.5
+  ],
+  "loop_1_-16": [
+   10.5,
+   -16.0
+  ],
+  "xs_1_4": [
+   4.0,
+   -44.0
+  ],
+  "xs_1_6.5": [
+   6.5,
+   -44.0
+  ],
+  "xs_1_9": [
+   9.0,
+   -44.0
+  ],
+  "xn_1_3": [
+   3.0,
+   -16.0
+  ],
+  "xn_1_5.5": [
+   5.5,
+   -16.0
+  ],
+  "xn_1_8": [
+   8.0,
+   -16.0
+  ],
+  "xd_1": [
+   8.4,
+   -31.0
+  ],
+  "view_kurz": [
+   0.0,
+   1.4
+  ],
+  "view_anderson": [
+   -5.268,
+   9.268
+  ],
+  "view_smith": [
+   5.268,
+   9.268
+  ],
+  "view_miller": [
+   -5.268,
+   -1.268
+  ],
+  "view_johnson": [
+   5.268,
+   -1.268
+  ],
+  "view_williams": [
+   11.6,
+   4.0
+  ],
+  "view_davis": [
+   -11.6,
+   4.0
+  ],
+  "view_wilson": [
+   2.6,
+   -5.1
+  ],
+  "view_brown": [
+   -2.6,
+   -5.1
+  ],
+  "view_garcia": [
+   -4.2,
+   23.45
+  ],
+  "view_thompson": [
+   4.2,
+   23.45
+  ],
+  "view_whitfield": [
+   -10.45,
+   -24.5
+  ],
+  "view_foster": [
+   -10.75,
+   -30.5
+  ],
+  "view_bennett": [
+   -10.75,
+   -37.0
+  ],
+  "view_hayes": [
+   -10.75,
+   -42.5
+  ],
+  "view_reynolds": [
+   10.75,
+   -18.5
+  ],
+  "view_mercer": [
+   10.75,
+   -24.5
+  ],
+  "view_coleman": [
+   10.75,
+   -30.5
+  ],
+  "view_sullivan": [
+   10.75,
+   -37.0
+  ],
+  "view_parker": [
+   10.75,
+   -42.5
+  ],
+  "view_harrington": [
+   0.0,
+   -35.3
+  ],
+  "view_callahan": [
+   -10.6,
+   -18.5
+  ],
+  "fore_c": [
+   0,
+   19.0
+  ],
+  "fore_door": [
+   0,
+   20.6
+  ],
+  "door_in": [
+   0,
+   21.6
+  ],
+  "aisle_c": [
+   0,
+   22.38
+  ],
+  "aisle_-4": [
+   -4.0,
+   22.5
+  ],
+  "aisle_-2.2": [
+   -2.2,
+   22.5
+  ],
+  "aisle_2.2": [
+   2.2,
+   22.5
+  ],
+  "aisle_4": [
+   4.0,
+   22.5
+  ],
+  "view_angel_wing_scan": [
+   -10.607,
+   -6.607
+  ],
+  "view_upright_19412": [
+   10.607,
+   -6.607
+  ],
+  "shops_cross": [
+   0,
+   -51.0
+  ],
+  "giftshop_door": [
+   -2.5,
+   -51
+  ],
+  "giftshop_in": [
+   -5.4,
+   -51,
+   1.75
+  ],
+  "giftshop_mid": [
+   -7.4,
+   -51,
+   1.75
+  ],
+  "giftshop_left": [
+   -7.4,
+   -52.6,
+   1.75
+  ],
+  "giftshop_right": [
+   -7.4,
+   -49.4,
+   1.75
+  ],
+  "accessories_door": [
+   2.5,
+   -51
+  ],
+  "accessories_in": [
+   5.4,
+   -51,
+   1.75
+  ],
+  "accessories_mid": [
+   7.4,
+   -51,
+   1.75
+  ],
+  "accessories_left": [
+   7.4,
+   -49.4,
+   1.75
+  ],
+  "accessories_right": [
+   7.4,
+   -52.6,
+   1.75
+  ]
+ },
+ "edges": [
+  [
+   "aisle_-2.2",
+   "aisle_-4"
+  ],
+  [
+   "aisle_-2.2",
+   "aisle_c"
+  ],
+  [
+   "aisle_-2.2",
+   "view_garcia"
+  ],
+  [
+   "aisle_-4",
+   "view_garcia"
+  ],
+  [
+   "aisle_2.2",
+   "aisle_4"
+  ],
+  [
+   "aisle_2.2",
+   "aisle_c"
+  ],
+  [
+   "aisle_2.2",
+   "view_thompson"
+  ],
+  [
+   "aisle_4",
+   "view_thompson"
+  ],
+  [
+   "aisle_c",
+   "door_in"
+  ],
+  [
+   "aisle_c",
+   "fore_door"
+  ],
+  [
+   "court_axis_-15",
+   "fount_5"
+  ],
+  [
+   "court_axis_-15",
+   "fount_6"
+  ],
+  [
+   "court_axis_-15",
+   "fount_7"
+  ],
+  [
+   "court_axis_-15",
+   "gate"
+  ],
+  [
+   "court_axis_-15",
+   "main_-12.6"
+  ],
+  [
+   "court_axis_-15",
+   "xn_-1_3"
+  ],
+  [
+   "court_axis_-15",
+   "xn_1_3"
+  ],
+  [
+   "court_axis_-24.8",
+   "dback_0"
+  ],
+  [
+   "court_axis_-24.8",
+   "fount_0"
+  ],
+  [
+   "court_axis_-24.8",
+   "fount_1"
+  ],
+  [
+   "court_axis_-24.8",
+   "fount_11"
+  ],
+  [
+   "cross_-3.9",
+   "cross_-6"
+  ],
+  [
+   "cross_-3.9",
+   "plaza_5"
+  ],
+  [
+   "cross_-3.9",
+   "plaza_6"
+  ],
+  [
+   "cross_-3.9",
+   "plaza_7"
+  ],
+  [
+   "cross_-6",
+   "ring_180"
+  ],
+  [
+   "cross_3.9",
+   "cross_6"
+  ],
+  [
+   "cross_3.9",
+   "plaza_1"
+  ],
+  [
+   "cross_3.9",
+   "plaza_2"
+  ],
+  [
+   "cross_3.9",
+   "plaza_3"
+  ],
+  [
+   "cross_6",
+   "ring_0"
+  ],
+  [
+   "dback_-3",
+   "dback_-6.2"
+  ],
+  [
+   "dback_-3",
+   "dback_0"
+  ],
+  [
+   "dback_-3",
+   "dgap_-1_b"
+  ],
+  [
+   "dback_-6.2",
+   "dside_-1_c"
+  ],
+  [
+   "dback_0",
+   "dback_3"
+  ],
+  [
+   "dback_3",
+   "dback_6.2"
+  ],
+  [
+   "dback_3",
+   "dgap_1_b"
+  ],
+  [
+   "dback_6.2",
+   "dside_1_c"
+  ],
+  [
+   "dfront_-3",
+   "dfront_-6.2"
+  ],
+  [
+   "dfront_-3",
+   "dfront_0"
+  ],
+  [
+   "dfront_-3",
+   "dgap_-1_f"
+  ],
+  [
+   "dfront_-3",
+   "pool_-1_-36.2"
+  ],
+  [
+   "dfront_-3",
+   "pool_-1_-38"
+  ],
+  [
+   "dfront_-3",
+   "view_harrington"
+  ],
+  [
+   "dfront_-6.2",
+   "dside_-1_a"
+  ],
+  [
+   "dfront_0",
+   "dfront_3"
+  ],
+  [
+   "dfront_0",
+   "pool_-1_-36.2"
+  ],
+  [
+   "dfront_0",
+   "pool_1_-36.2"
+  ],
+  [
+   "dfront_0",
+   "view_harrington"
+  ],
+  [
+   "dfront_3",
+   "dfront_6.2"
+  ],
+  [
+   "dfront_3",
+   "dgap_1_f"
+  ],
+  [
+   "dfront_3",
+   "pool_1_-36.2"
+  ],
+  [
+   "dfront_3",
+   "pool_1_-38"
+  ],
+  [
+   "dfront_3",
+   "view_harrington"
+  ],
+  [
+   "dfront_6.2",
+   "dside_1_a"
+  ],
+  [
+   "dgap_-1",
+   "dgap_-1_b"
+  ],
+  [
+   "dgap_-1",
+   "dgap_-1_f"
+  ],
+  [
+   "dgap_-1_f",
+   "pool_-1_-36.2"
+  ],
+  [
+   "dgap_1",
+   "dgap_1_b"
+  ],
+  [
+   "dgap_1",
+   "dgap_1_f"
+  ],
+  [
+   "dgap_1_f",
+   "pool_1_-36.2"
+  ],
+  [
+   "door_in",
+   "fore_c"
+  ],
+  [
+   "door_in",
+   "fore_door"
+  ],
+  [
+   "door_in",
+   "outer_90"
+  ],
+  [
+   "dside_-1_a",
+   "dside_-1_b"
+  ],
+  [
+   "dside_-1_b",
+   "dside_-1_c"
+  ],
+  [
+   "dside_-1_b",
+   "xd_-1"
+  ],
+  [
+   "dside_1_a",
+   "dside_1_b"
+  ],
+  [
+   "dside_1_b",
+   "dside_1_c"
+  ],
+  [
+   "dside_1_b",
+   "xd_1"
+  ],
+  [
+   "fore_c",
+   "fore_door"
+  ],
+  [
+   "fore_c",
+   "main_16.5"
+  ],
+  [
+   "fore_c",
+   "outer_100"
+  ],
+  [
+   "fore_c",
+   "outer_80"
+  ],
+  [
+   "fore_c",
+   "outer_90"
+  ],
+  [
+   "fore_door",
+   "outer_100"
+  ],
+  [
+   "fore_door",
+   "outer_80"
+  ],
+  [
+   "fore_door",
+   "outer_90"
+  ],
+  [
+   "fount_0",
+   "fount_1"
+  ],
+  [
+   "fount_0",
+   "fount_11"
+  ],
+  [
+   "fount_1",
+   "fount_2"
+  ],
+  [
+   "fount_10",
+   "fount_11"
+  ],
+  [
+   "fount_10",
+   "fount_9"
+  ],
+  [
+   "fount_2",
+   "fount_3"
+  ],
+  [
+   "fount_3",
+   "fount_4"
+  ],
+  [
+   "fount_4",
+   "fount_5"
+  ],
+  [
+   "fount_4",
+   "xn_1_3"
+  ],
+  [
+   "fount_5",
+   "fount_6"
+  ],
+  [
+   "fount_5",
+   "xn_1_3"
+  ],
+  [
+   "fount_6",
+   "fount_7"
+  ],
+  [
+   "fount_6",
+   "gate"
+  ],
+  [
+   "fount_6",
+   "xn_-1_3"
+  ],
+  [
+   "fount_6",
+   "xn_1_3"
+  ],
+  [
+   "fount_7",
+   "fount_8"
+  ],
+  [
+   "fount_7",
+   "xn_-1_3"
+  ],
+  [
+   "fount_8",
+   "fount_9"
+  ],
+  [
+   "fount_8",
+   "xn_-1_3"
+  ],
+  [
+   "gate",
+   "main_-12.6"
+  ],
+  [
+   "gate",
+   "outer_-90"
+  ],
+  [
+   "loop_-1_-16",
+   "loop_-1_-18.5"
+  ],
+  [
+   "loop_-1_-16",
+   "view_callahan"
+  ],
+  [
+   "loop_-1_-16",
+   "xn_-1_8"
+  ],
+  [
+   "loop_-1_-18.5",
+   "loop_-1_-21.5"
+  ],
+  [
+   "loop_-1_-18.5",
+   "view_callahan"
+  ],
+  [
+   "loop_-1_-21.5",
+   "loop_-1_-24.5"
+  ],
+  [
+   "loop_-1_-21.5",
+   "view_callahan"
+  ],
+  [
+   "loop_-1_-21.5",
+   "view_whitfield"
+  ],
+  [
+   "loop_-1_-24.5",
+   "loop_-1_-27.5"
+  ],
+  [
+   "loop_-1_-24.5",
+   "view_whitfield"
+  ],
+  [
+   "loop_-1_-27.5",
+   "view_foster"
+  ],
+  [
+   "loop_-1_-27.5",
+   "view_whitfield"
+  ],
+  [
+   "loop_-1_-31",
+   "loop_-1_-34"
+  ],
+  [
+   "loop_-1_-31",
+   "view_foster"
+  ],
+  [
+   "loop_-1_-31",
+   "xd_-1"
+  ],
+  [
+   "loop_-1_-34",
+   "loop_-1_-37"
+  ],
+  [
+   "loop_-1_-34",
+   "view_bennett"
+  ],
+  [
+   "loop_-1_-37",
+   "loop_-1_-40"
+  ],
+  [
+   "loop_-1_-37",
+   "view_bennett"
+  ],
+  [
+   "loop_-1_-40",
+   "loop_-1_-42.5"
+  ],
+  [
+   "loop_-1_-40",
+   "view_bennett"
+  ],
+  [
+   "loop_-1_-40",
+   "view_hayes"
+  ],
+  [
+   "loop_-1_-42.5",
+   "loop_-1_-44"
+  ],
+  [
+   "loop_-1_-42.5",
+   "view_hayes"
+  ],
+  [
+   "loop_-1_-42.5",
+   "xs_-1_9"
+  ],
+  [
+   "loop_-1_-44",
+   "view_hayes"
+  ],
+  [
+   "loop_-1_-44",
+   "xs_-1_9"
+  ],
+  [
+   "loop_1_-16",
+   "loop_1_-18.5"
+  ],
+  [
+   "loop_1_-16",
+   "view_reynolds"
+  ],
+  [
+   "loop_1_-16",
+   "xn_1_8"
+  ],
+  [
+   "loop_1_-18.5",
+   "loop_1_-21.5"
+  ],
+  [
+   "loop_1_-18.5",
+   "view_reynolds"
+  ],
+  [
+   "loop_1_-21.5",
+   "loop_1_-24.5"
+  ],
+  [
+   "loop_1_-21.5",
+   "view_mercer"
+  ],
+  [
+   "loop_1_-21.5",
+   "view_reynolds"
+  ],
+  [
+   "loop_1_-24.5",
+   "loop_1_-27.5"
+  ],
+  [
+   "loop_1_-24.5",
+   "view_mercer"
+  ],
+  [
+   "loop_1_-27.5",
+   "view_coleman"
+  ],
+  [
+   "loop_1_-27.5",
+   "view_mercer"
+  ],
+  [
+   "loop_1_-31",
+   "loop_1_-34"
+  ],
+  [
+   "loop_1_-31",
+   "view_coleman"
+  ],
+  [
+   "loop_1_-31",
+   "xd_1"
+  ],
+  [
+   "loop_1_-34",
+   "loop_1_-37"
+  ],
+  [
+   "loop_1_-34",
+   "view_sullivan"
+  ],
+  [
+   "loop_1_-37",
+   "loop_1_-40"
+  ],
+  [
+   "loop_1_-37",
+   "view_sullivan"
+  ],
+  [
+   "loop_1_-40",
+   "loop_1_-42.5"
+  ],
+  [
+   "loop_1_-40",
+   "view_parker"
+  ],
+  [
+   "loop_1_-40",
+   "view_sullivan"
+  ],
+  [
+   "loop_1_-42.5",
+   "loop_1_-44"
+  ],
+  [
+   "loop_1_-42.5",
+   "view_parker"
+  ],
+  [
+   "loop_1_-42.5",
+   "xs_1_9"
+  ],
+  [
+   "loop_1_-44",
+   "view_parker"
+  ],
+  [
+   "loop_1_-44",
+   "xs_1_9"
+  ],
+  [
+   "main_-0.4",
+   "main_-2.3"
+  ],
+  [
+   "main_-0.4",
+   "plaza_0"
+  ],
+  [
+   "main_-0.4",
+   "view_kurz"
+  ],
+  [
+   "main_-12.6",
+   "main_-9.5"
+  ],
+  [
+   "main_-12.6",
+   "outer_-80"
+  ],
+  [
+   "main_-12.6",
+   "outer_-90"
+  ],
+  [
+   "main_-12.6",
+   "outer_260"
+  ],
+  [
+   "main_-2.3",
+   "ring_-90"
+  ],
+  [
+   "main_-7",
+   "main_-9.5"
+  ],
+  [
+   "main_-7",
+   "ring_-90"
+  ],
+  [
+   "main_-9.5",
+   "outer_-90"
+  ],
+  [
+   "main_10.6",
+   "main_13"
+  ],
+  [
+   "main_10.6",
+   "main_8.4"
+  ],
+  [
+   "main_10.6",
+   "ring_90"
+  ],
+  [
+   "main_13",
+   "main_14.8"
+  ],
+  [
+   "main_13",
+   "ring_105"
+  ],
+  [
+   "main_13",
+   "ring_75"
+  ],
+  [
+   "main_13",
+   "ring_90"
+  ],
+  [
+   "main_14.8",
+   "main_16.5"
+  ],
+  [
+   "main_14.8",
+   "ring_105"
+  ],
+  [
+   "main_14.8",
+   "ring_75"
+  ],
+  [
+   "main_14.8",
+   "ring_90"
+  ],
+  [
+   "main_16.5",
+   "outer_90"
+  ],
+  [
+   "main_8.4",
+   "plaza_4"
+  ],
+  [
+   "outer_-10",
+   "outer_-20"
+  ],
+  [
+   "outer_-10",
+   "outer_0"
+  ],
+  [
+   "outer_-20",
+   "outer_-30"
+  ],
+  [
+   "outer_-30",
+   "outer_-40"
+  ],
+  [
+   "outer_-40",
+   "outer_-50"
+  ],
+  [
+   "outer_-50",
+   "outer_-60"
+  ],
+  [
+   "outer_-60",
+   "outer_-70"
+  ],
+  [
+   "outer_-70",
+   "outer_-80"
+  ],
+  [
+   "outer_-80",
+   "outer_-90"
+  ],
+  [
+   "outer_-90",
+   "outer_260"
+  ],
+  [
+   "outer_0",
+   "outer_10"
+  ],
+  [
+   "outer_10",
+   "outer_20"
+  ],
+  [
+   "outer_100",
+   "outer_110"
+  ],
+  [
+   "outer_100",
+   "outer_90"
+  ],
+  [
+   "outer_110",
+   "outer_120"
+  ],
+  [
+   "outer_120",
+   "outer_130"
+  ],
+  [
+   "outer_130",
+   "outer_140"
+  ],
+  [
+   "outer_140",
+   "outer_150"
+  ],
+  [
+   "outer_150",
+   "outer_160"
+  ],
+  [
+   "outer_160",
+   "outer_170"
+  ],
+  [
+   "outer_170",
+   "outer_180"
+  ],
+  [
+   "outer_180",
+   "outer_190"
+  ],
+  [
+   "outer_190",
+   "outer_200"
+  ],
+  [
+   "outer_20",
+   "outer_30"
+  ],
+  [
+   "outer_200",
+   "outer_210"
+  ],
+  [
+   "outer_210",
+   "outer_220"
+  ],
+  [
+   "outer_220",
+   "outer_230"
+  ],
+  [
+   "outer_230",
+   "outer_240"
+  ],
+  [
+   "outer_240",
+   "outer_250"
+  ],
+  [
+   "outer_250",
+   "outer_260"
+  ],
+  [
+   "outer_30",
+   "outer_40"
+  ],
+  [
+   "outer_40",
+   "outer_50"
+  ],
+  [
+   "outer_50",
+   "outer_60"
+  ],
+  [
+   "outer_60",
+   "outer_70"
+  ],
+  [
+   "outer_70",
+   "outer_80"
+  ],
+  [
+   "outer_80",
+   "outer_90"
+  ],
+  [
+   "plaza_0",
+   "plaza_1"
+  ],
+  [
+   "plaza_0",
+   "plaza_7"
+  ],
+  [
+   "plaza_0",
+   "view_kurz"
+  ],
+  [
+   "plaza_1",
+   "plaza_2"
+  ],
+  [
+   "plaza_1",
+   "plaza_3"
+  ],
+  [
+   "plaza_1",
+   "plaza_7"
+  ],
+  [
+   "plaza_1",
+   "view_kurz"
+  ],
+  [
+   "plaza_2",
+   "plaza_3"
+  ],
+  [
+   "plaza_3",
+   "plaza_4"
+  ],
+  [
+   "plaza_3",
+   "plaza_5"
+  ],
+  [
+   "plaza_4",
+   "plaza_5"
+  ],
+  [
+   "plaza_5",
+   "plaza_6"
+  ],
+  [
+   "plaza_5",
+   "plaza_7"
+  ],
+  [
+   "plaza_6",
+   "plaza_7"
+  ],
+  [
+   "plaza_7",
+   "view_kurz"
+  ],
+  [
+   "pool_-1_-36.2",
+   "pool_-1_-38"
+  ],
+  [
+   "pool_-1_-36.2",
+   "view_harrington"
+  ],
+  [
+   "pool_-1_-38",
+   "pool_-1_-40"
+  ],
+  [
+   "pool_-1_-40",
+   "pool_-1_-42"
+  ],
+  [
+   "pool_-1_-42",
+   "pool_-1_-44"
+  ],
+  [
+   "pool_-1_-44",
+   "pool_-1_-45.4"
+  ],
+  [
+   "pool_-1_-44",
+   "sgate"
+  ],
+  [
+   "pool_-1_-44",
+   "xs_-1_4"
+  ],
+  [
+   "pool_-1_-45.4",
+   "sgate"
+  ],
+  [
+   "pool_1_-36.2",
+   "pool_1_-38"
+  ],
+  [
+   "pool_1_-36.2",
+   "view_harrington"
+  ],
+  [
+   "pool_1_-38",
+   "pool_1_-40"
+  ],
+  [
+   "pool_1_-40",
+   "pool_1_-42"
+  ],
+  [
+   "pool_1_-42",
+   "pool_1_-44"
+  ],
+  [
+   "pool_1_-44",
+   "pool_1_-45.4"
+  ],
+  [
+   "pool_1_-44",
+   "sgate"
+  ],
+  [
+   "pool_1_-44",
+   "xs_1_4"
+  ],
+  [
+   "pool_1_-45.4",
+   "sgate"
+  ],
+  [
+   "ring_-15",
+   "ring_-30"
+  ],
+  [
+   "ring_-15",
+   "ring_0"
+  ],
+  [
+   "ring_-30",
+   "view_johnson"
+  ],
+  [
+   "ring_-60",
+   "ring_-75"
+  ],
+  [
+   "ring_-60",
+   "view_johnson"
+  ],
+  [
+   "ring_-60",
+   "view_wilson"
+  ],
+  [
+   "ring_-75",
+   "ring_-90"
+  ],
+  [
+   "ring_-75",
+   "view_wilson"
+  ],
+  [
+   "ring_-90",
+   "ring_255"
+  ],
+  [
+   "ring_-90",
+   "view_brown"
+  ],
+  [
+   "ring_-90",
+   "view_wilson"
+  ],
+  [
+   "ring_0",
+   "ring_15"
+  ],
+  [
+   "ring_0",
+   "view_williams"
+  ],
+  [
+   "ring_105",
+   "ring_120"
+  ],
+  [
+   "ring_105",
+   "ring_90"
+  ],
+  [
+   "ring_120",
+   "view_anderson"
+  ],
+  [
+   "ring_15",
+   "ring_30"
+  ],
+  [
+   "ring_150",
+   "ring_165"
+  ],
+  [
+   "ring_150",
+   "view_anderson"
+  ],
+  [
+   "ring_165",
+   "ring_180"
+  ],
+  [
+   "ring_180",
+   "ring_195"
+  ],
+  [
+   "ring_180",
+   "view_davis"
+  ],
+  [
+   "ring_195",
+   "ring_210"
+  ],
+  [
+   "ring_210",
+   "view_miller"
+  ],
+  [
+   "ring_240",
+   "ring_255"
+  ],
+  [
+   "ring_240",
+   "view_brown"
+  ],
+  [
+   "ring_240",
+   "view_miller"
+  ],
+  [
+   "ring_255",
+   "view_brown"
+  ],
+  [
+   "ring_30",
+   "view_smith"
+  ],
+  [
+   "ring_60",
+   "ring_75"
+  ],
+  [
+   "ring_60",
+   "view_smith"
+  ],
+  [
+   "ring_75",
+   "ring_90"
+  ],
+  [
+   "sfore",
+   "sgate_out"
+  ],
+  [
+   "sgate",
+   "sgate_out"
+  ],
+  [
+   "view_coleman",
+   "xd_1"
+  ],
+  [
+   "view_foster",
+   "xd_-1"
+  ],
+  [
+   "view_hayes",
+   "xs_-1_9"
+  ],
+  [
+   "view_parker",
+   "xs_1_9"
+  ],
+  [
+   "xn_-1_3",
+   "xn_-1_5.5"
+  ],
+  [
+   "xn_-1_5.5",
+   "xn_-1_8"
+  ],
+  [
+   "xn_1_3",
+   "xn_1_5.5"
+  ],
+  [
+   "xn_1_5.5",
+   "xn_1_8"
+  ],
+  [
+   "xs_-1_4",
+   "xs_-1_6.5"
+  ],
+  [
+   "xs_-1_6.5",
+   "xs_-1_9"
+  ],
+  [
+   "xs_1_4",
+   "xs_1_6.5"
+  ],
+  [
+   "xs_1_6.5",
+   "xs_1_9"
+  ],
+  [
+   "outer_220",
+   "view_angel_wing_scan"
+  ],
+  [
+   "outer_230",
+   "view_angel_wing_scan"
+  ],
+  [
+   "outer_-40",
+   "view_upright_19412"
+  ],
+  [
+   "outer_-50",
+   "view_upright_19412"
+  ],
+  [
+   "shops_cross",
+   "giftshop_door"
+  ],
+  [
+   "giftshop_door",
+   "giftshop_in"
+  ],
+  [
+   "giftshop_in",
+   "giftshop_mid"
+  ],
+  [
+   "giftshop_mid",
+   "giftshop_left"
+  ],
+  [
+   "giftshop_mid",
+   "giftshop_right"
+  ],
+  [
+   "shops_cross",
+   "accessories_door"
+  ],
+  [
+   "accessories_door",
+   "accessories_in"
+  ],
+  [
+   "accessories_in",
+   "accessories_mid"
+  ],
+  [
+   "accessories_mid",
+   "accessories_left"
+  ],
+  [
+   "accessories_mid",
+   "accessories_right"
+  ],
+  [
+   "sfore",
+   "shops_cross"
+  ]
+ ],
+ "markers": [
+  {
+   "node": "sgate",
+   "title": "South Court gate"
+  },
+  {
+   "node": "court_axis_-24.8",
+   "title": "South Court"
+  },
+  {
+   "node": "dfront_0",
+   "title": "Reflecting pool"
+  },
+  {
+   "node": "gate",
+   "title": "Garden gate"
+  },
+  {
+   "node": "main_-9.5",
+   "title": "Arbor"
+  },
+  {
+   "node": "plaza_0",
+   "title": "Main garden"
+  },
+  {
+   "node": "main_13",
+   "title": "Main walk"
+  },
+  {
+   "node": "fore_door",
+   "title": "Conservatory"
+  },
+  {
+   "node": "aisle_c",
+   "title": "Conservatory interior"
+  }
+ ],
+ "validation": {
+  "mask": "tools/walkmask.npy (0.1 m cells)",
+  "clearance_m": 0.3,
+  "edgesKept": 293,
+  "candidateEdgesRejected": 18
+ },
+ "shops": [
+  {
+   "id": "giftshop",
+   "store": "shop",
+   "title": "Gift Shop",
+   "center": [
+    -7,
+    -51
+   ],
+   "front": [
+    1,
+    0
+   ],
+   "nodes": [
+    "shops_cross",
+    "giftshop_door",
+    "giftshop_in",
+    "giftshop_mid",
+    "giftshop_left",
+    "giftshop_right"
+   ],
+   "inside": "giftshop_in",
+   "walk": [
+    [
+     -9.38,
+     -4.75,
+     -53.38,
+     -48.62
+    ],
+    [
+     -5.0,
+     -3.3,
+     -51.45,
+     -50.55
+    ],
+    [
+     -3.6,
+     -1.25,
+     -51.9,
+     -50.1
+    ]
+   ],
+   "shadowStopY": -46.3
+  },
+  {
+   "id": "accessories",
+   "store": "acc",
+   "title": "Accessories",
+   "center": [
+    7,
+    -51
+   ],
+   "front": [
+    -1,
+    0
+   ],
+   "nodes": [
+    "shops_cross",
+    "accessories_door",
+    "accessories_in",
+    "accessories_mid",
+    "accessories_left",
+    "accessories_right"
+   ],
+   "inside": "accessories_in",
+   "walk": [
+    [
+     4.75,
+     9.38,
+     -53.38,
+     -48.62
+    ],
+    [
+     3.3,
+     5.0,
+     -51.45,
+     -50.55
+    ],
+    [
+     1.25,
+     3.6,
+     -51.9,
+     -50.1
+    ]
+   ],
+   "shadowStopY": -46.3
+  }
+ ]
+}

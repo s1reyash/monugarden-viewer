@@ -1,0 +1,10 @@
+name: Idea
+description: Something that would make the garden easier or better to walk.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change, and who does it help?
+    validations:
+      required: true

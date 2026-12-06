@@ -1,0 +1,54 @@
+{
+ "tile": "E3",
+ "core": [
+  0.0,
+  17.5,
+  3.0,
+  20.5
+ ],
+ "glb": "assets/tiles/E3/tile.glb",
+ "tex": {
+  "env_combined": {
+   "file": "assets/tiles/E3/env_combined.webp",
+   "lo": "assets/tiles/E3/env_combined_lo.webp",
+   "K": 6.0,
+   "w": 2048,
+   "h": 2048
+  },
+  "ground": {
+   "file": "assets/tiles/E3/ground.webp",
+   "lo": "assets/tiles/E3/ground_lo.webp",
+   "K": 6.0,
+   "w": 3072,
+   "h": 3072
+  },
+  "mon_albedo": {
+   "file": "assets/tiles/E3/mon_albedo.webp",
+   "lo": "assets/tiles/E3/mon_albedo_lo.webp",
+   "K": 1.0,
+   "w": 1024,
+   "h": 1024
+  },
+  "mon_irr": {
+   "file": "assets/tiles/E3/mon_irr.webp",
+   "lo": "assets/tiles/E3/mon_irr_lo.webp",
+   "K": 16.0,
+   "w": 1024,
+   "h": 1024
+  }
+ },
+ "scans": {},
+ "ground": {
+  "xMin": 0.0,
+  "xMax": 17.5,
+  "yMin": 3.0,
+  "yMax": 20.5
+ },
+ "tris": {
+  "T_E3_env": 6194,
+  "T_E3_ground": 2,
+  "T_E3_mon": 41244
+ },
+ "bytes": 3101618,
+ "bytes_lo": 1027348
+}

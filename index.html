@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estate Garden Showroom · Interactive preview (rev11)</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="fade" aria-hidden="true"></div>
+<header id="bar">
+  <div class="title">Estate Garden Showroom <span>interactive preview · rev11</span></div>
+  <div class="actions">
+    <button id="btnOverview" class="btn" disabled><span class="full">⟵ Back to overview</span><span class="short">⟵ Back</span></button>
+    <button id="btnSkip" class="btn ghost" hidden>Skip walk ▸▸</button>
+    <button id="btnSound" class="btn ghost" aria-pressed="false" title="Ambient garden sound (birds, fountain, breeze)">🔈 Sound</button>
+    <button id="btnPhoto" class="btn ghost desk" aria-pressed="false" title="Hide every control for a clean picture (P key; P or Esc brings them back)">📷 Photo</button>
+    <button id="btnMenu" class="btn ghost" aria-expanded="true" aria-controls="menu">Displays ☰</button>
+  </div>
+</header>
+<aside id="menu">
+  <h2>Displays</h2>
+  <ul class="hint">
+    <li><span class="lg-d" aria-hidden="true"></span><b>Displays</b> have a gold headstone tag with the family name. Tap one (or pick it below) to stand in front of that stone. Drag to walk around it, scroll or pinch to zoom.</li>
+    <li><span class="lg-s" aria-hidden="true"></span><b>Path stops</b> are green rings on the walkways. Tap one to walk toward it. White arrows on the ground show every way on from where you stand.</li>
+    <li><b>Guide me</b> starts the tour at the first display; <b>◀ / ▶</b> step through it and <b>Auto</b> moves on by itself. <b>Walk</b> leaves the tour and puts you on the paths. The map shows where you are and which way you face: tap it to jump.</li>
+    <li>Keys while walking: ↑ ↓ ← → move, A / D turn, W / S look up and down. While viewing: → / ← next and previous. Share a display with <code>?d=&lt;id&gt;</code> in the link.</li>
+    <li><b>Photo</b> (or the P key) hides every control for a clean picture of any stone. Press P or Esc to bring them back. A link with <code>?photo=1</code> opens that way.</li>
+  </ul>
+  <ol id="list"></ol>
+  <p class="credits">Ambient sound (Wikimedia Commons): birds “Waidachswald Oberschefflenz Abend” by Evillan (CC0) · fountain “Fountain in Toulouse” by aldor (public domain) · breeze “Leaves in the wind” by Gravity Sound (CC BY 4.0). Trimmed, mono, looped.</p>
+</aside>
+<section id="tour" aria-label="Guided tour">
+  <div class="cap" aria-live="polite"><span id="tourKind" class="kind" aria-hidden="true"></span><span id="tourStep" class="step"></span><b id="tourTitle"></b><small id="tourSub"></small></div>
+  <div class="row">
+    <button id="btnPrev" class="btn tb" title="Previous display (← key)" aria-label="Previous display">◀</button>
+    <button id="btnGuide" class="btn tb wide" title="Start the tour at the first display">Guide me</button>
+    <button id="btnNext" class="btn tb" title="Next display (→ key)" aria-label="Next display">▶</button>
+    <button id="btnAuto" class="btn tb" aria-pressed="false" title="Move to the next display every few seconds">Auto</button>
+    <button id="btnWalk" class="btn tb" aria-pressed="false" title="Walk the garden paths from here">Walk</button>
+    <button id="btnLabels" class="btn tb" aria-pressed="true" title="Show or hide the display names">Labels</button>
+  </div>
+</section>
+<figure id="mapbox">
+  <canvas id="minimap" width="180" height="180" role="img" aria-label="Garden map: tap a display to view it, or a path to walk there"></canvas>
+  <figcaption class="legend"><span class="lg-d" aria-hidden="true"></span>Display <span class="lg-s" aria-hidden="true"></span>Path stop <span class="lg-y" aria-hidden="true"></span>You</figcaption>
+</figure>
+<div id="status" role="status"></div>
+<div id="tilestatus" role="status" aria-live="polite"></div>
+<nav id="navbar" aria-label="Display navigation">
+  <div class="cap" aria-hidden="true"><span id="tourKindM" class="kind"></span><span id="tourStepM" class="step"></span><b id="tourTitleM"></b></div>
+  <div class="row">
+    <button id="btnPrevM" class="btn" title="Previous display" aria-label="Previous display">◀</button>
+    <button id="btnAutoM" class="btn" aria-pressed="false" title="Move to the next display every few seconds">Auto</button>
+    <button id="btnMenuM" class="btn" aria-expanded="false" aria-controls="menu">Displays</button>
+    <button id="btnWalkM" class="btn" aria-pressed="false" title="Walk the garden paths from here">Walk</button>
+    <button id="btnNextM" class="btn" title="Next display" aria-label="Next display">▶</button>
+  </div>
+</nav>
+<button id="btnPhotoExit" class="btn" type="button" aria-label="Exit photo mode" title="Exit photo mode">✕ Exit photo</button>
+<div id="loading"><div class="spin"></div><div id="loadtxt">Loading garden…</div></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+name: Bug report
+description: Something in the garden didn't work the way it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What were you doing, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link you were on
+      placeholder: "http://localhost:8080/?d=garcia"
+  - type: input
+    id: device
+    attributes:
+      label: Phone or computer, and browser
+      placeholder: "iPhone 12, Safari / Windows laptop, Chrome"
+    validations:
+      required: true
+  - type: textarea
+    id: shot
+    attributes:
+      label: Screenshot or screen recording
