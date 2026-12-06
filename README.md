@@ -45,7 +45,7 @@ Bug reports, phone testing and code are all welcome. Start with [CONTRIBUTING.md
 
 ## License
 
-- **Code** (`*.js`, `*.mjs`, `*.py`, `*.html`, `*.css`, `tests/`, `tools/`): [MIT](LICENSE).
-- **The garden and monument art** (the 3D models, textures, photos and baked tiles in `assets/` and `scenes/*/assets/`) is **not** MIT. It's © MonuCore Technologies, all rights reserved. You may run it locally to develop and test the viewer, but not host it or use it in your own product. Bring your own garden. See [ASSETS.md](ASSETS.md).
+- **Code** (`*.js`, `*.mjs`, `*.py`, `*.html`, `*.css`, `tests/`, `tools/`) is under the [Functional Source License 1.1](LICENSE) (FSL-1.1-ALv2). You can use it, change it, learn from it, and build your own things with it. The one thing you can't do is offer it as a commercial product or service that competes with MonuGardens. **Each version becomes Apache 2.0, fully open source, two years after it's released.**
+- **The garden and monument art** (the 3D models, textures, photos and baked tiles in `assets/` and `scenes/*/assets/`) is © Nick Kurz, all rights reserved. You may run it locally to develop and test the viewer, but not host it or use it in your own product. Bring your own garden. See [ASSETS.md](ASSETS.md).
 - The ambient audio has its own licenses ([AUDIO_CREDITS.md](AUDIO_CREDITS.md)), and three.js is MIT (`vendor/three/LICENSE`).
-- "MonuGarden", "MonuGardens" and the MonuCore name are trademarks and aren't covered by the MIT license. Forks are welcome under a different name.
+- "MonuGarden", "MonuGardens" and the MonuCore name are trademarks and aren't licensed to you. Forks are welcome under a different name.

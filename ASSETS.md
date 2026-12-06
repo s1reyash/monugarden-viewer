@@ -1,6 +1,6 @@
 # Garden and monument art
 
-The following files are © 2026 MonuCore Technologies, all rights reserved. They are **not** covered by the MIT License in `LICENSE`:
+The following files are © 2026 Nick Kurz, all rights reserved. They are **not** covered by the code license in `LICENSE`:
 
 - 3D models: `*.glb` in `assets/` and `scenes/*/assets/`
 - Baked tiles and lightmaps: `assets/tiles/`

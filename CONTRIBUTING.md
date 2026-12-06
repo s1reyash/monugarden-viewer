@@ -28,4 +28,6 @@ node --test tests/*.test.mjs       # Node 22, nothing to install
 
 ## How changes get in
 
-A maintainer reviews every pull request, usually within a day or two. The goal is to merge, so if something needs work, we'll say exactly what. By sending a pull request, you agree your code is released under the [MIT License](LICENSE).
+A maintainer reviews every pull request, usually within a day or two. The goal is to merge, so if something needs work, we'll say exactly what.
+
+**One-time sign-off:** on your first pull request, a bot asks you to sign the [Contributor License Agreement](CLA.md) by posting one comment. You keep the copyright in your work. The viewer is released under the [Functional Source License](LICENSE), and each version becomes Apache 2.0 after two years.
