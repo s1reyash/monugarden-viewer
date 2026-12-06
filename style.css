@@ -112,4 +112,10 @@
 /* shop buildings (shops3d.js): the name and price of the shelf item under the mouse */
 #shopTip{position:fixed;z-index:5;pointer-events:none;background:#16301f;color:#f7f3e3;padding:6px 11px;border-radius:999px;font:600 13px system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 4px 14px #0005;max-width:240px;overflow:hidden;text-overflow:ellipsis}
 #shopTip[hidden],.photo #shopTip{display:none}
+#loadingOverlay{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#0f1a14d9;color:#f7f3e3;transition:opacity .35s ease}
+#loadingOverlay.done{opacity:0;pointer-events:none}
+.loading-box{width:min(280px,80vw);display:flex;flex-direction:column;gap:8px;text-align:center;font-size:13px}
+.loading-track{height:6px;border-radius:999px;background:#ffffff29;overflow:hidden}
+#loadingFill{height:100%;width:0%;background:#b89140;transition:width .2s ease}
+@media (prefers-reduced-motion:reduce){#loadingOverlay,#loadingFill{transition:none!important}}
 .photo #bar,.photo #menu,.photo #tour,.photo #mapbox,.photo #navbar,.photo #status,.photo #tilestatus,.photo #labels{display:none!important}
