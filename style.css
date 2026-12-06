@@ -112,4 +112,5 @@
 /* shop buildings (shops3d.js): the name and price of the shelf item under the mouse */
 #shopTip{position:fixed;z-index:5;pointer-events:none;background:#16301f;color:#f7f3e3;padding:6px 11px;border-radius:999px;font:600 13px system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 4px 14px #0005;max-width:240px;overflow:hidden;text-overflow:ellipsis}
 #shopTip[hidden],.photo #shopTip{display:none}
+#list li button:focus-visible,#tour button:focus-visible,.btn:focus-visible{outline:2px solid #b89140;outline-offset:2px}
 .photo #bar,.photo #menu,.photo #tour,.photo #mapbox,.photo #navbar,.photo #status,.photo #tilestatus,.photo #labels{display:none!important}
